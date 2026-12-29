@@ -1,0 +1,8 @@
+{
+  "type": "SELL",
+  "amount": "100.00",
+  "portfolio": [
+    { "symbol": "AAPL", "weight": "60", "price": "200.00" },
+    { "symbol": "TSLA", "weight": "40", "price": "250.00" }
+  ]
+}
